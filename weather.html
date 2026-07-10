@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+<a href="/">Home</a>
+
+<a href="/about">About</a>
+
+<a href="/skills">Skills</a>
+
+<a href="/projects">Projects</a>
+
+<a href="/contact">Contact</a>
+
+</nav>
+
+<h1>🌦 Weather App</h1>
+<img class="project-image"
+     src="{{ url_for('static', filename='images/weather.png') }}" alt="Weather App">
+<h2>Project Overview</h2>
+
+<p>
+This Weather App is developed using Python.
+It fetches live weather information by connecting to an online Weather API.
+The user enters a city name, and the application displays the current weather details.
+</p>
+
+<h2>Technologies Used</h2>
+
+<div class="skill">Python</div>
+
+<div class="skill">Flask</div>
+
+<div class="skill">Requests</div>
+
+<div class="skill">Colorama</div>
+
+<h2>Features</h2>
+
+<p>✔ Search weather by city name.</p>
+
+<p>✔ Uses API to get live weather data.</p>
+
+<p>✔ Displays temperature and weather conditions.</p>
+
+<p>✔ Shows latitude and longitude.</p>
+
+<a href="/projects">
+    <button>⬅ Back to Projects</button>
+</a>
+
+</body>
+</html>

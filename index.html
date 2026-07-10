@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nishra Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+<a href="/">Home</a>
+
+<a href="/about">About</a>
+
+<a href="/skills">Skills</a>
+
+<a href="/projects">Projects</a>
+
+<a href="/contact">Contact</a>
+
+</nav>
+<div class="hero">
+
+    <div class="hero-text">
+
+        <h1>Hello, I'm Nishra </h1>
+
+        <h2>Software Engineering Student</h2>
+
+        <p>
+            I love Python, Flask, HTML and CSS.
+            My dream is to become a Professional Software Engineer
+            and build amazing websites and applications.
+        </p>
+
+        <a href="/about">
+            <button>About Me</button>
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="{{ url_for('static', filename='images/nishra2.jpeg') }}" alt="Nishra">
+
+    </div>
+
+</div>
+</body>
+</html>
+
+
